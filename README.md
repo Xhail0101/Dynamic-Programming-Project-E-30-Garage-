@@ -24,7 +24,9 @@ CSS
 
 # Home Page:
 <img src="home.jpg">
+
 # Contact Page:
 <img src="contact.jpg">
+
 # Services Page:
 <img src="services.jpg">

@@ -1,4 +1,4 @@
-E-30 Garage – Car Maintenance Website
+#E-30 Garage – Car Maintenance Website
 
 E-30 Garage is a modern and responsive website developed using Next.js and JavaScript for an automotive maintenance workshop
 
@@ -22,9 +22,9 @@ React.js
 
 CSS
 
-Home Page:
+#Home Page:
 <img src="home.jpg">
-Contact Page:
+#Contact Page:
 <img src="contact.jpg">
-Services Page:
+#Services Page:
 <img src="services.jpg">
